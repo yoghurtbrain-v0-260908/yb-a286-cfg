@@ -1,0 +1,12 @@
+{
+  "name": "yb-a286-cfg",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@11.6.0",
+  "scripts": {
+    "hello": "echo a286-cfg-marker"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.7"
+  }
+}
